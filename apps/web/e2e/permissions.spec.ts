@@ -3,7 +3,7 @@ import { eq } from "drizzle-orm"
 
 import { db, member, user } from "@repo/db"
 
-import { signUpAndVerify, uniqueEmail } from "./helpers/auth.ts"
+import { signUpAndVerify, uniqueEmail } from "./helpers/auth"
 
 /**
  * What a role hides, and what it refuses.

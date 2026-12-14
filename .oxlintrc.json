@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/oxc-project/oxc/main/npm/oxlint/configuration_schema.json",
-  "extends": ["./tooling/oxlint/base.json"],
+  "extends": ["./node_modules/@jleveneur/config/oxlint/base.json"],
   // JS plugins are alpha in Oxlint and are resolved from this file, not from
   // an extended config. Settings are read from the root config only.
   "jsPlugins": ["@shadcn/lint"],

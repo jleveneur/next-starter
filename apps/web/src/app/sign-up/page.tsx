@@ -3,8 +3,8 @@ import { redirect } from "next/navigation"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { SignUpForm } from "@/components/sign-up-form.tsx"
-import { getSession } from "@/lib/session.ts"
+import { SignUpForm } from "@/components/sign-up-form"
+import { getSession } from "@/lib/session"
 
 export default async function SignUpPage() {
   if ((await getSession()) !== null) {

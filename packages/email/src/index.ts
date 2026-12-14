@@ -3,7 +3,7 @@ import { Resend } from "resend"
 import { env } from "@repo/env"
 import { logger } from "@repo/logger"
 
-import { writeToOutbox } from "./outbox.ts"
+import { writeToOutbox } from "./outbox"
 
 export type SendEmailInput = {
   to: string
@@ -66,5 +66,5 @@ function firstLink(html: string): string {
   return escaped === undefined ? "(no link in this message)" : escaped.replaceAll("&amp;", "&")
 }
 
-export { invitationEmail, resetPasswordEmail, verificationEmail, type Email } from "./templates.ts"
-export { OUTBOX_FILE, parseOutbox, type OutboxEntry } from "./outbox.ts"
+export { invitationEmail, resetPasswordEmail, verificationEmail, type Email } from "./templates"
+export { OUTBOX_FILE, parseOutbox, type OutboxEntry } from "./outbox"

@@ -5,7 +5,7 @@ import { expect } from "@playwright/test"
 
 import { OUTBOX_FILE, parseOutbox, type OutboxEntry } from "@repo/email"
 
-import { E2E } from "../../playwright.config.ts"
+import { E2E } from "../../playwright.config"
 
 /**
  * Reads the mail the app would have sent.

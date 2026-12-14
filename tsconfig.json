@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "./tooling/typescript/node.json",
+  "extends": "@jleveneur/config/tsconfig/node.json",
   // No `baseUrl` anywhere in this repo: oxlint's type-aware backend (tsgolint,
   // built on typescript-go) does not support it. Each package owns its own
   // tsconfig; this one covers the root-level scripts and configs.

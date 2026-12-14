@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test"
 
-import { waitForEmailLink } from "./outbox.ts"
+import { waitForEmailLink } from "./outbox"
 
 export const PASSWORD = "correct-horse-battery"
 

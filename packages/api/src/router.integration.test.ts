@@ -6,8 +6,8 @@ import { eq, sql } from "drizzle-orm"
 import { auth } from "@repo/auth"
 import { db, member, post, user } from "@repo/db"
 
-import { createContext } from "./context.ts"
-import { appRouter } from "./router.ts"
+import { createContext } from "./context"
+import { appRouter } from "./router"
 
 /** The error a promise rejects with; fails when it resolves instead. */
 async function rejectionOf(promise: Promise<unknown>): Promise<unknown> {

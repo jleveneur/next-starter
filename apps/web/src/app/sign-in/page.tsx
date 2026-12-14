@@ -3,9 +3,9 @@ import { redirect } from "next/navigation"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { SignInForm } from "@/components/sign-in-form.tsx"
-import { safeRedirect } from "@/lib/safe-redirect.ts"
-import { getSession } from "@/lib/session.ts"
+import { SignInForm } from "@/components/sign-in-form"
+import { safeRedirect } from "@/lib/safe-redirect"
+import { getSession } from "@/lib/session"
 
 export default async function SignInPage({
   searchParams

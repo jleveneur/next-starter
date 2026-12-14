@@ -9,7 +9,7 @@ import { Button } from "@repo/ui/components/button"
 import { Field, FieldError, FieldGroup, FieldLabel } from "@repo/ui/components/field"
 import { Input } from "@repo/ui/components/input"
 
-import { serverError, submitToServer } from "@/lib/submit-to-server.ts"
+import { serverError, submitToServer } from "@/lib/submit-to-server"
 
 const schema = z.object({
   password: z.string().min(8, "Use at least 8 characters.")

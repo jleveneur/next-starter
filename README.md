@@ -71,10 +71,12 @@ packages/
   logger/         Structured logging with redaction   @repo/logger
   ui/             shadcn/ui components                @repo/ui
 tooling/
-  oxlint/         Shared lint rules
   tailwind/       Shared design tokens
-  typescript/     Shared tsconfig bases
 ```
+
+The TypeScript bases, the Oxlint rules, commitlint and the Git hooks come from
+[jleveneur/config](https://github.com/jleveneur/config), installed from GitHub
+as `@jleveneur/config`, and so do the CI workflow and the Renovate preset.
 
 Internal packages ship TypeScript source and are never built. Next compiles
 them through `transpilePackages`; `bun test` and `bun check` read them directly.

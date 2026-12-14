@@ -12,7 +12,7 @@ import { Button } from "@repo/ui/components/button"
 import { Field, FieldError, FieldLabel } from "@repo/ui/components/field"
 import { Input } from "@repo/ui/components/input"
 
-import { serverError, submitToServer } from "@/lib/submit-to-server.ts"
+import { serverError, submitToServer } from "@/lib/submit-to-server"
 
 export type MemberRow = {
   id: string

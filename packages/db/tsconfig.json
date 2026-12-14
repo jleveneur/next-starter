@@ -1,5 +1,5 @@
 {
-  "extends": "@repo/tsconfig/node.json",
+  "extends": "@jleveneur/config/tsconfig/node.json",
   "include": ["src/**/*.ts", "drizzle.config.ts"],
   "exclude": ["node_modules"]
 }

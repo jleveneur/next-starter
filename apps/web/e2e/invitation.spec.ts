@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test"
 
-import { signOut, signUpAndVerify, uniqueEmail } from "./helpers/auth.ts"
-import { waitForEmailLink } from "./helpers/outbox.ts"
+import { signOut, signUpAndVerify, uniqueEmail } from "./helpers/auth"
+import { waitForEmailLink } from "./helpers/outbox"
 
 test("an owner can invite someone, and they can join", async ({ page }) => {
   const ownerEmail = uniqueEmail("owner")

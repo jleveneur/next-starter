@@ -13,5 +13,10 @@
   // the `check` after `bun` as a binary it cannot find.
   "ignoreBinaries": ["check"],
 
+  // commitlint runs from the shared Lefthook hook and the shared CI workflow
+  // (jleveneur/config), and config-conventional is extended by the shared
+  // commitlint config: none of them is visible from this repository.
+  "ignoreDependencies": ["@commitlint/cli", "@commitlint/config-conventional"],
+
   "ignoreExportsUsedInFile": true
 }

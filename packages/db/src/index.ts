@@ -3,7 +3,7 @@ import postgres from "postgres"
 
 import { env } from "@repo/env"
 
-import * as schema from "./schema.ts"
+import * as schema from "./schema"
 
 /**
  * The database handle.
@@ -31,4 +31,4 @@ export const db = drizzle(client, { schema })
 export type Database = typeof db
 
 export { schema }
-export * from "./schema.ts"
+export * from "./schema"

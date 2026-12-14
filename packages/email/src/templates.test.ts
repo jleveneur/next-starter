@@ -1,7 +1,7 @@
 import { describe, expect, it } from "bun:test"
 
-import { parseOutbox } from "./outbox.ts"
-import { escapeHtml, invitationEmail, resetPasswordEmail, verificationEmail } from "./templates.ts"
+import { parseOutbox } from "./outbox"
+import { escapeHtml, invitationEmail, resetPasswordEmail, verificationEmail } from "./templates"
 
 const URL_UNDER_TEST = "https://app.example.com/api/auth/verify-email?token=abc123"
 

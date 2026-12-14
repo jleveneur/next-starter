@@ -4,12 +4,12 @@ import { redirect } from "next/navigation"
 import { auth } from "@repo/auth"
 import { isRole, roles } from "@repo/authz"
 
-import { MembersPanel } from "@/components/members-panel.tsx"
-import { OrganizationSwitcher } from "@/components/organization-switcher.tsx"
-import { Posts } from "@/components/posts.tsx"
-import { SignOutButton } from "@/components/sign-out-button.tsx"
-import { api } from "@/lib/api.ts"
-import { getSession } from "@/lib/session.ts"
+import { MembersPanel } from "@/components/members-panel"
+import { OrganizationSwitcher } from "@/components/organization-switcher"
+import { Posts } from "@/components/posts"
+import { SignOutButton } from "@/components/sign-out-button"
+import { api } from "@/lib/api"
+import { getSession } from "@/lib/session"
 
 export default async function DashboardPage() {
   const session = await getSession()

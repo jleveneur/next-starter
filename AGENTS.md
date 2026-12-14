@@ -45,7 +45,7 @@ packages/email     Transactional email, and the local outbox without a key
 packages/logger    Structured logging with credential redaction
 packages/env       Zod-validated environment
 packages/ui        shadcn/ui components
-tooling/*          Lint, Tailwind, and tsconfig configuration
+tooling/tailwind   Tailwind theme (TypeScript, Oxlint, commitlint and Lefthook come from jleveneur/config)
 scripts/           Repository setup scripts, run from package.json
 ```
 

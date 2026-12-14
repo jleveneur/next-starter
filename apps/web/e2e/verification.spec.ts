@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test"
 
-import { PASSWORD, signIn, uniqueEmail } from "./helpers/auth.ts"
-import { waitForEmailLink } from "./helpers/outbox.ts"
+import { PASSWORD, signIn, uniqueEmail } from "./helpers/auth"
+import { waitForEmailLink } from "./helpers/outbox"
 
 test("sign-up does not sign you in until the address is confirmed", async ({ page }) => {
   const email = uniqueEmail("verify")

@@ -1,6 +1,6 @@
 import { ORPCError, os } from "@orpc/server"
 
-import type { Context } from "./context.ts"
+import type { Context } from "./context"
 
 /** Base builder. Anyone can call these, signed in or not. */
 export const publicProcedure = os.$context<Context>()

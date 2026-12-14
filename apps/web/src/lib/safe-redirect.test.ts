@@ -1,6 +1,6 @@
 import { describe, expect, it } from "bun:test"
 
-import { safeRedirect } from "./safe-redirect.ts"
+import { safeRedirect } from "./safe-redirect"
 
 describe("safeRedirect", () => {
   it("keeps a path on this site", () => {

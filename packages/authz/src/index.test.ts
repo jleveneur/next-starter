@@ -1,6 +1,6 @@
 import { describe, expect, it } from "bun:test"
 
-import { isRole, roleNames, roles } from "./index.ts"
+import { isRole, roleNames, roles } from "./index"
 
 describe("organization roles", () => {
   it("lets every role create a post", () => {

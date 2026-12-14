@@ -7,7 +7,7 @@ import { authClient } from "@repo/auth/client"
 import { Button } from "@repo/ui/components/button"
 import { FieldError } from "@repo/ui/components/field"
 
-import { serverError, submitToServer } from "@/lib/submit-to-server.ts"
+import { serverError, submitToServer } from "@/lib/submit-to-server"
 
 /**
  * Accepting has no fields, but it has a pending state and a server error, so it
