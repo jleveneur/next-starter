@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test"
 
-import { PASSWORD, signIn, signOut, signUpAndVerify, uniqueEmail } from "./helpers/auth.ts"
-import { waitForEmailLink } from "./helpers/outbox.ts"
+import { PASSWORD, signIn, signOut, signUpAndVerify, uniqueEmail } from "./helpers/auth"
+import { waitForEmailLink } from "./helpers/outbox"
 
 const NEW_PASSWORD = "a-different-correct-horse"
 

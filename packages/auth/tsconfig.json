@@ -1,5 +1,5 @@
 {
-  "extends": "@repo/tsconfig/node.json",
+  "extends": "@jleveneur/config/tsconfig/node.json",
   "compilerOptions": {
     "lib": ["es2024", "dom"],
     "jsx": "react-jsx"

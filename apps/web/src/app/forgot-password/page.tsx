@@ -3,8 +3,8 @@ import { redirect } from "next/navigation"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { ForgotPasswordForm } from "@/components/forgot-password-form.tsx"
-import { getSession } from "@/lib/session.ts"
+import { ForgotPasswordForm } from "@/components/forgot-password-form"
+import { getSession } from "@/lib/session"
 
 export default async function ForgotPasswordPage() {
   if ((await getSession()) !== null) {

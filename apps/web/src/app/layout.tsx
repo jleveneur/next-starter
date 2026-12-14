@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import type { ReactNode } from "react"
 
-import { Providers } from "@/components/providers.tsx"
+import { Providers } from "@/components/providers"
 
 import "./globals.css"
 

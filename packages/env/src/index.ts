@@ -1,6 +1,6 @@
 import { createEnv } from "@t3-oss/env-nextjs"
 
-import { client, server } from "./schema.ts"
+import { client, server } from "./schema"
 
 /**
  * The validated environment, parsed once when this module is first imported.

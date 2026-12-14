@@ -4,8 +4,8 @@ import { call, ORPCError } from "@orpc/server"
 
 import type { Session } from "@repo/auth"
 
-import type { Context } from "./context.ts"
-import { orgProcedure, protectedProcedure, publicProcedure } from "./procedures.ts"
+import type { Context } from "./context"
+import { orgProcedure, protectedProcedure, publicProcedure } from "./procedures"
 
 const whoami = protectedProcedure.handler(({ context }) => context.user.id)
 const tenant = orgProcedure.handler(({ context }) => context.organizationId)

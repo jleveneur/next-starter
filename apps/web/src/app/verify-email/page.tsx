@@ -3,8 +3,8 @@ import { redirect } from "next/navigation"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { ResendVerificationButton } from "@/components/resend-verification-button.tsx"
-import { getSession } from "@/lib/session.ts"
+import { ResendVerificationButton } from "@/components/resend-verification-button"
+import { getSession } from "@/lib/session"
 
 export default async function VerifyEmailPage({
   searchParams

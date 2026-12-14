@@ -11,8 +11,8 @@ import { Button } from "@repo/ui/components/button"
 import { Field, FieldError } from "@repo/ui/components/field"
 import { Input } from "@repo/ui/components/input"
 
-import { orpc } from "@/lib/orpc.ts"
-import { serverError } from "@/lib/submit-to-server.ts"
+import { orpc } from "@/lib/orpc"
+import { serverError } from "@/lib/submit-to-server"
 
 const schema = z.object({
   title: z.string().min(1, "Write something first.").max(200, "Keep it under 200 characters.")

@@ -2,7 +2,7 @@ import Link from "next/link"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { ResetPasswordForm } from "@/components/reset-password-form.tsx"
+import { ResetPasswordForm } from "@/components/reset-password-form"
 
 /**
  * Better Auth validates the token on its own route and redirects here, adding

@@ -1,5 +1,5 @@
 {
-  "extends": "@repo/tsconfig/react-library.json",
+  "extends": "@jleveneur/config/tsconfig/react-library.json",
   "compilerOptions": {
     "paths": {
       "@repo/ui/*": ["./src/*"]

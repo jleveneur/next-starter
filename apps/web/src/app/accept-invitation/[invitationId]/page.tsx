@@ -3,8 +3,8 @@ import { redirect } from "next/navigation"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@repo/ui/components/card"
 
-import { AcceptInvitation } from "@/components/accept-invitation.tsx"
-import { getSession } from "@/lib/session.ts"
+import { AcceptInvitation } from "@/components/accept-invitation"
+import { getSession } from "@/lib/session"
 
 /**
  * Where an invitation link lands.

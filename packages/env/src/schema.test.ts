@@ -2,7 +2,7 @@ import { describe, expect, it } from "bun:test"
 
 import { z } from "zod"
 
-import { server } from "./schema.ts"
+import { server } from "./schema"
 
 const schema = z.object(server)
 

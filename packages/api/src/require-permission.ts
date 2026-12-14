@@ -3,7 +3,7 @@ import { ORPCError } from "@orpc/server"
 import { auth } from "@repo/auth"
 import type { statement } from "@repo/authz"
 
-import { orgProcedure } from "./procedures.ts"
+import { orgProcedure } from "./procedures"
 
 /** A permission request, e.g. `{ post: ["delete"] }`. Keys come from `@repo/authz`. */
 export type Permissions = Partial<{

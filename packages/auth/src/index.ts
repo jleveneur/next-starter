@@ -8,7 +8,7 @@ import { db } from "@repo/db"
 import { invitationEmail, resetPasswordEmail, sendEmail, verificationEmail } from "@repo/email"
 import { env } from "@repo/env"
 
-import { rememberActiveOrganization, resolveActiveOrganization } from "./active-organization.ts"
+import { rememberActiveOrganization, resolveActiveOrganization } from "./active-organization"
 
 const DAY_IN_SECONDS = 60 * 60 * 24
 
@@ -141,4 +141,4 @@ export const auth = betterAuth({
 
 export type Session = typeof auth.$Infer.Session
 
-export { createPersonalOrganization, resolveActiveOrganization } from "./active-organization.ts"
+export { createPersonalOrganization, resolveActiveOrganization } from "./active-organization"

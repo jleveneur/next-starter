@@ -4,8 +4,8 @@ import { z } from "zod"
 
 import { db, member, organization, post } from "@repo/db"
 
-import { orgProcedure, protectedProcedure, publicProcedure } from "./procedures.ts"
-import { requirePermission } from "./require-permission.ts"
+import { orgProcedure, protectedProcedure, publicProcedure } from "./procedures"
+import { requirePermission } from "./require-permission"
 
 /**
  * The API surface.
